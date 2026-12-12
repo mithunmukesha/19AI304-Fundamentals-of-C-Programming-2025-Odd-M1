@@ -37,10 +37,8 @@ int main()
     return 0;
 }
 # Output:
-Integer literal   : 10  (size = 4 bytes)
-Float literal     : 3.140000  (size = 8 bytes)
-Character literal : A  (size = 4 bytes)
-String literal    : Hello C  (size = 8 bytes)
+<img width="602" height="272" alt="image" src="https://github.com/user-attachments/assets/e4a240d6-eee5-4e69-8408-85fd3ce18ec9" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -84,8 +82,8 @@ int main()
     return 0;
 }
 # Output:
-Value of PI (macro constant)   : 3.141590
-Value of DAYS (const variable) : 7
+<img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/2acff9e4-14ef-44e2-8ebb-d5b3a223a2ef" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -125,10 +123,8 @@ int main()
     return 0;
 }
 # Output:
-Integer   : 25
-Float     : 5.750000
-Double    : 12345.678901
-Character : Z
+<img width="491" height="282" alt="image" src="https://github.com/user-attachments/assets/34c57c23-78a4-4e0a-8054-4bb77ef8fa4c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -203,23 +199,8 @@ int main()
     return 0;
 }
 # Output:
-Enter two integers: 10 3
+<img width="537" height="651" alt="image" src="https://github.com/user-attachments/assets/a25a934a-39ba-4eeb-ab7d-bbde473248d4" />
 
---- Arithmetic Operations ---
-Sum        (a + b) = 13
-Difference (a - b) = 7
-Product    (a * b) = 30
-Quotient   (a / b) = 3
-Remainder  (a % b) = 1
-
---- Bitwise Operations ---
-AND         (a & b)  = 2
-OR          (a | b)  = 11
-XOR         (a ^ b)  = 9
-Left shift  (a << b) = 80
-Right shift (a >> b) = 1
-NOT of a    (~a)     = -11
-NOT of b    (~b)     = -4
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -283,17 +264,8 @@ int main()
     return 0;
 }
 # Output:
-Enter a character: 7
-Digit
+<img width="465" height="337" alt="image" src="https://github.com/user-attachments/assets/571dbcc6-f4b4-4a42-ac3a-95483a8e88b8" />
 
-Enter a character: e
-Vowel
-
-Enter a character: k
-Consonant
-
-Enter a character: @
-Special Symbol
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
