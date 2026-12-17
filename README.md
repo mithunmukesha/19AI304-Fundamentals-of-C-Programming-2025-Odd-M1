@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 9/9/26
+# Date : 26/10/26
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -37,7 +37,8 @@ int main()
     return 0;
 }
 # Output:
-<img width="602" height="272" alt="image" src="https://github.com/user-attachments/assets/e4a240d6-eee5-4e69-8408-85fd3ce18ec9" />
+<img width="1920" height="1080" alt="Screenshot (56)" src="https://github.com/user-attachments/assets/0e0ed4b0-edfc-48c5-adc0-890720e9ad4d" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -47,7 +48,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 9/9/26
+# Date : 26/10/26
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -82,7 +83,8 @@ int main()
     return 0;
 }
 # Output:
-<img width="572" height="257" alt="image" src="https://github.com/user-attachments/assets/2acff9e4-14ef-44e2-8ebb-d5b3a223a2ef" />
+<img width="1920" height="1080" alt="Screenshot (57)" src="https://github.com/user-attachments/assets/b0915114-f181-46cf-be22-cc7158648046" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -123,8 +125,8 @@ int main()
     return 0;
 }
 # Output:
-<img width="491" height="282" alt="image" src="https://github.com/user-attachments/assets/34c57c23-78a4-4e0a-8054-4bb77ef8fa4c" />
 
+<img width="1920" height="1080" alt="Screenshot (58)" src="https://github.com/user-attachments/assets/761f4d1e-832b-45e8-bc1f-b0a94d187798" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -199,7 +201,8 @@ int main()
     return 0;
 }
 # Output:
-<img width="537" height="651" alt="image" src="https://github.com/user-attachments/assets/a25a934a-39ba-4eeb-ab7d-bbde473248d4" />
+<img width="1920" height="1080" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/f4cdf886-7e34-4fe9-a709-166a981f6ccd" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -264,7 +267,7 @@ int main()
     return 0;
 }
 # Output:
-<img width="465" height="337" alt="image" src="https://github.com/user-attachments/assets/571dbcc6-f4b4-4a42-ac3a-95483a8e88b8" />
+<img width="1920" height="1080" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/da2ef757-a906-490a-be7c-43b63d0a44d1" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
